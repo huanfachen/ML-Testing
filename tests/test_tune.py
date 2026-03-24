@@ -105,3 +105,15 @@ def test_tune_model_best_estimator_can_predict(processed_data):
     best_est = result["grid_search"].best_estimator_
     preds = best_est.predict(X_test)
     assert len(preds) == len(X_test)
+
+
+# def test_tune_model_uses_default_param_grid_when_none(processed_data):
+#     """When param_grid is None, tune_model should use DEFAULT_PARAM_GRID."""
+#     X_train, _, y_train, _ = processed_data
+#     # Call without param_grid to trigger the default assignment (line 54)
+#     result = tune.tune_model(X_train, y_train, cv=2, n_jobs=1)
+#     # Verify that best_params contains keys from DEFAULT_PARAM_GRID
+#     assert "max_depth" in result["best_params"]
+#     assert "min_samples_leaf" in result["best_params"]
+#     assert "max_features" in result["best_params"]
+#     assert result["best_params"] is not None
