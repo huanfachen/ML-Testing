@@ -4,4 +4,4 @@ This repo contains tutorial code for testing machine learning systems, based on 
 
 This repo is created as part of Week 10 of CASA0006 (Data Science for Spatial Systems) module.
 
-This repo is inpired by the great Made-with-ML repo (https://github.com/GokuMohandas/Made-With-ML/tree/main).
+This repo has been inpired by the great Made-with-ML repo (https://github.com/GokuMohandas/Made-With-ML/tree/main).
